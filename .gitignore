@@ -1,0 +1,67 @@
+# ===== Python bytecode / caches =====
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ===== Virtual environments =====
+.venv/
+venv/
+env/
+ENV/
+.conda/
+.condarc
+.python-version
+
+# ===== Packaging / build =====
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# ===== Test / tooling caches =====
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+.cache/
+
+# ===== Jupyter / Colab =====
+.ipynb_checkpoints/
+*.ipynb
+
+# ===== OS / IDE =====
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ===== Logs =====
+*.log
+
+# ===== Data / artifacts (do not commit) =====
+# model weights are generated locally; keep only resources/.gitkeep in repo
+resources/*.joblib
+resources/*.pkl
+resources/*.pickle
+resources/*.onnx
+resources/*.bin
+
+# dataset / intermediate arrays
+*.npy
+*.npz
+*.parquet
+*.csv
+
+# predictions outputs
+predictions.json
+*.predictions.json
+*.jsonl
+
+# optional artifacts folder
+artifacts/
+outputs/
